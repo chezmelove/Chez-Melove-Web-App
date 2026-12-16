@@ -250,7 +250,7 @@ export default function CinematicHero() {
               <div className="animate-text flex items-center justify-center gap-4">
                 <button
                   onClick={() =>openBooking()}
-                  className="bg-white text-neutral-950 px-6 py-3 text-xs uppercase tracking-[0.2em] font-semibold transition-transform active:scale-95"
+                  className="bg-gradient-to-r from-red-800 to-pink-300 text-white px-6 py-3 text-xs uppercase tracking-[0.2em] font-semibold transition-transform active:scale-95"
                 >
                   Book Session
                 </button>

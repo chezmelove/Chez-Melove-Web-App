@@ -187,6 +187,7 @@ export default function HeaderMatrix() {
             sm:w-[78px]
           "
         >
+           <div className="rounded-full bg-gradient-to-r from-red-800 to-pink-300 p-.5">
             <Image
               src="/images/logo.png"
               alt="Chez Melove Unisex Salon"
@@ -195,6 +196,7 @@ export default function HeaderMatrix() {
               priority
               className="h-14 w-auto object-contain transition-opacity duration-300 group-hover:opacity-90 lg:h-12 xl:h-12"
             />
+            </div>
         </Link>
 
         {/* Elegant vertical divider */}
@@ -239,7 +241,7 @@ export default function HeaderMatrix() {
                     className="
                       absolute top-[7px]
                       h-[3px] w-5 rounded-full
-                      bg-[#c9a227]
+                      bg-gradient-to-r from-red-800 to-pink-300
                     "
                     aria-hidden="true"
                   />
@@ -303,8 +305,8 @@ export default function HeaderMatrix() {
               group relative flex h-[46px] w-[46px]
               cursor-pointer items-center justify-center
               rounded-[15px]
-              border border-neutral-800
-              bg-neutral-950 text-white
+              
+             bg-gradient-to-r from-red-800 to-pink-300 text-white
               shadow-[0_3px_10px_rgba(0,0,0,0.16)]
               outline-none
               transition-all duration-300 ease-out
@@ -384,7 +386,8 @@ export default function HeaderMatrix() {
             className="group flex shrink-0 items-center outline-none"
             aria-label="Chez Melove Unisex Salon home"
           >
-            <Image
+            <div className="rounded-full bg-gradient-to-r from-red-800 to-pink-300 p-.5">
+              <Image
               src="/images/logo.png"
               alt="Chez Melove Unisex Salon"
               width={250}
@@ -392,6 +395,8 @@ export default function HeaderMatrix() {
               priority
               className="h-9 w-auto object-contain transition-opacity duration-300 group-hover:opacity-90 lg:h-12 xl:h-12"
             />
+            </div>
+            
           </Link>
 
           {/* Desktop links */}
@@ -453,7 +458,7 @@ export default function HeaderMatrix() {
               className="
                 inline-flex shrink-0 cursor-pointer
                 items-center justify-center whitespace-nowrap
-                bg-neutral-900 px-3 py-2.5
+                bg-gradient-to-r from-red-800 to-pink-300 px-3 py-2.5
                 text-[9px] font-medium
                 uppercase tracking-[0.12em]
                 text-white shadow-lg transition-all duration-300
