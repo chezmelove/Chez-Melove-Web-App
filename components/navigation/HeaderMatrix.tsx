@@ -14,6 +14,7 @@ import {
   CalendarDays,
   Check,
 } from "lucide-react";
+import Image from "next/image";
 
 interface NavItem {
   label: string;
@@ -186,40 +187,14 @@ export default function HeaderMatrix() {
             sm:w-[78px]
           "
         >
-          <span className="flex flex-col items-center justify-center leading-none">
-            <span
-              className="
-                font-serif text-[13px] font-medium
-                tracking-[0.12em] text-neutral-900
-                transition-colors duration-300
-                group-hover:text-[#a78218]
-                sm:text-[15px]
-              "
-            >
-              CHEZ
-            </span>
-
-            <span
-              className="
-                mt-[3px] font-sans text-[10px]
-                font-light tracking-[0.19em]
-                text-neutral-500
-                sm:text-[11px]
-              "
-            >
-              MELOVE
-            </span>
-
-            <span
-              className="
-                mt-[5px] h-[2px] w-5
-                rounded-full bg-[#c9a227]
-                transition-all duration-300
-                group-hover:w-8
-              "
-              aria-hidden="true"
+            <Image
+              src="/images/logo.png"
+              alt="Chez Melove Unisex Salon"
+              width={250}
+              height={250}
+              priority
+              className="h-14 w-auto object-contain transition-opacity duration-300 group-hover:opacity-90 lg:h-12 xl:h-12"
             />
-          </span>
         </Link>
 
         {/* Elegant vertical divider */}
@@ -409,44 +384,14 @@ export default function HeaderMatrix() {
             className="group flex shrink-0 items-center outline-none"
             aria-label="Chez Melove Unisex Salon home"
           >
-            <div
-              className="
-                flex shrink-0 items-center whitespace-nowrap
-                text-sm font-light tracking-[0.12em]
-                text-neutral-900
-                lg:text-base lg:tracking-[0.18em]
-                xl:text-xl xl:tracking-[0.25em]
-              "
-            >
-              <span className="mr-1.5 font-medium lg:mr-2">
-                CHEZ
-              </span>
-
-              <span
-                className="
-                  font-extralight text-neutral-400
-                  transition-colors duration-300
-                  group-hover:text-neutral-900
-                "
-              >
-                ME LOVE
-              </span>
-
-              <span
-                className="
-                  ml-2 border-l border-neutral-300
-                  pl-2 text-[8px] font-medium
-                  uppercase tracking-[0.15em]
-                  text-neutral-400
-                  lg:ml-3 lg:pl-3 lg:text-[9px]
-                  lg:tracking-[0.2em]
-                  xl:ml-4 xl:pl-4 xl:text-[10px]
-                  xl:tracking-[0.3em]
-                "
-              >
-                Unisex Salon
-              </span>
-            </div>
+            <Image
+              src="/images/logo.png"
+              alt="Chez Melove Unisex Salon"
+              width={250}
+              height={250}
+              priority
+              className="h-9 w-auto object-contain transition-opacity duration-300 group-hover:opacity-90 lg:h-12 xl:h-12"
+            />
           </Link>
 
           {/* Desktop links */}
